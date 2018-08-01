@@ -6,4 +6,6 @@ There is a security vulnerability in one or more of angular.js dependencies.
 
 1. src/functions/package-lock.json in 4.2.0. Learn more, https://nvd.nist.gov/vuln/detail/CVE-2018-3728[CVE-2018-3728]
 
-It should be noted that https://github.com/angular/angular[angular] is a rewrite of https://github.com/angular/angular.js[angular.js].
+https://github.com/angular/angular[angular] is a rewrite of https://github.com/angular/angular.js[angular.js].
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
